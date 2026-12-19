@@ -1,0 +1,31 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Build files
+dist/
+**/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Postman private data
+.postman/
+postman/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal installation notes
+SLA_INSTALLATION.txt
