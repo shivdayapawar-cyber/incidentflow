@@ -278,8 +278,6 @@ Code0 was used as a development assistant, not as a replacement for understandin
 
 ## Application Screenshots
 
-Add actual screenshots of the running application in the `screenshots` folder.
-
 ### Dashboard
 
 ![IncidentFlow Dashboard](screenshots/dashboard.png)
