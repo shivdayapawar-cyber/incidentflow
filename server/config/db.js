@@ -1,12 +1,10 @@
-const mongoose = require("mongoose");
-const dns = require("dns");
 
-dns.setServers(["10.104.235.19"]);
+const mongoose = require("mongoose");
 
 const connectDB = async () => {
   try {
     await mongoose.connect(process.env.MONGO_URI, {
-      serverSelectionTimeoutMS: 10000,
+      serverSelectionTimeoutMS: 15000,
     });
 
     console.log("MongoDB connected successfully!");
