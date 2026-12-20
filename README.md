@@ -290,6 +290,14 @@ Code0 was used as a development assistant, not as a replacement for understandin
 
 ![Service Monitoring](screenshots/services.png)
 
+## Known Limitations
+
+- Automated unit and integration test coverage is not yet implemented.
+- Email and external notification integrations are not currently available.
+- Incident and user listing APIs do not currently implement pagination.
+- Service monitoring uses periodic HTTP health checks and basic response-based status classification.
+- Advanced monitoring analytics and alerting can be improved further.
+
 ## Future Improvements
 
 - Automated backend and frontend test coverage.
