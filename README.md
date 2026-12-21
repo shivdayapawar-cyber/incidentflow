@@ -2,6 +2,16 @@
 
 IncidentFlow is a MERN-stack web application designed to help teams manage technical incidents and monitor the health of their services. It provides a centralized platform to report, track, assign, and resolve incidents while monitoring service availability and tracking Service Level Agreements (SLAs).
 
+## Live Demo
+
+The IncidentFlow application is deployed and accessible online.
+
+- **Frontend (Live Website):** https://incidentflow-rho.vercel.app
+- **Backend (API):** https://incidentflow-api-jo9a.onrender.com
+- **GitHub Repository:** https://github.com/shivdayapawar-cyber/incidentflow
+
+**Note:** The backend is hosted on Render's free tier, so the first request after inactivity may take some time to respond.
+
 ## Features
 
 - User registration and login with JWT authentication.
